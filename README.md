@@ -2,7 +2,7 @@
 
 Creek is a Windows application designed to simplify Minecraft server hosting, game launching, and server management through a single interface.
 
-## Downloads
+## Links
 
 - [Official Website](https://creekapp.pages.dev/)
 - [Latest Release](https://github.com/r5ink/creek-downloads/releases/latest)
