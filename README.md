@@ -1,35 +1,17 @@
 # Creek
 
-Creek is a Windows application designed to simplify Minecraft server hosting, networking, game launching, and server management through a single interface.
+Creek is a Windows application for creating, hosting, and managing Minecraft servers directly from your computer.
 
-## Links
-
-- [Official Website](https://creekapp.pages.dev/)
-- [Latest Release](https://github.com/r5ink/creek-downloads/releases/latest)
-- [Download for Windows](https://github.com/r5ink/creek-downloads/releases/latest/download/CreekSetup.exe)
+[Official Website](https://creekapp.pages.dev/)
 
 ## Features
 
-- **Self Hosting** — Create and manage multiple Minecraft servers directly from your computer.
-- **Networking** — Host public servers through integrated Playit.gg networking without running a separate application.
+- Self Hosting — Create and manage Minecraft servers locally.
+- Networking — Make your servers public through integrated Playit.gg networking.
+- Shared Servers — Share and remotely manage servers with other Creek users.
 
-## Future Updates
+Creek supports Windows 10 and 11 and automatically updates without affecting existing servers, worlds, or settings.
 
-- **Minecraft** — Game launching, profiles, mods, and content management.
-- **Shared Servers** — Remote server management and collaboration.
-- Additional features, interface improvements, and bug fixes.
+## Downloads
 
-## Automatic Updates
-
-Creek automatically downloads and installs new updates while preserving your existing servers, worlds, and settings.
-
-**No manual reinstalls required.**
-
-## Compatibility
-
-- Windows 10 — Supported
-- Windows 11 — Supported
-- Linux — Planned
-- macOS — Planned
-
-This repository is used exclusively for official Creek releases and downloads.
+[All Releases](https://github.com/r5ink/creek-downloads/releases) | [Download Latest Version](https://github.com/r5ink/creek-downloads/releases/latest/download/CreekSetup.exe)
