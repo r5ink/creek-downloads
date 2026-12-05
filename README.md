@@ -12,6 +12,4 @@ Creek is a Windows application for creating, hosting, and managing Minecraft ser
 
 Creek supports Windows 10 and 11 and automatically updates without affecting existing servers, worlds, or settings.
 
-## Downloads
-
 [All Releases](https://github.com/r5ink/creek-downloads/releases) | [Download Latest Version](https://github.com/r5ink/creek-downloads/releases/latest/download/CreekSetup.exe)
